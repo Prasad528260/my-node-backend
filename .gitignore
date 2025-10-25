@@ -1,2 +1,43 @@
 .env
 node_modules
+logs
+# --- Node dependencies ---
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# --- Logs ---
+logs/
+*.log
+*.out
+*.err
+
+# --- Environment variables ---
+.env
+.env.local
+.env.*.local
+
+# --- Build / compiled output ---
+dist/
+build/
+coverage/
+.tmp/
+.cache/
+
+# --- OS / Editor files ---
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# --- Tests (if not needed in Git) ---
+# comment this out if you DO want to track test files
+test/
+__tests__/
+
+# --- Docker ---
+# keep your Dockerfile if it's part of your project
+# but ignore Docker build artifacts
+.env.example
